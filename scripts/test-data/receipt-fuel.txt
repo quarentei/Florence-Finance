@@ -1,0 +1,19 @@
+POSTO SHELL GASOLINA
+CNPJ: 34.028.567/0001-45
+Rua Imigrantes, 2000 - São Paulo - SP
+
+DATA: 01/02/2026 08:30
+BOMBA: 7B
+ATENDENTE: CARLOS
+
+GASOLINA COMUM (bomba: 7B)
+39.85 litros x R$ 5.99 = R$ 238.70
+
+METODO PAGAMENTO: DÉBITO
+BANDEIRA: VISA
+VALOR DEBITADO: R$ 238.70
+
+Troco: R$ 0,00
+Saldo anterior pré-pago: R$ 0,00
+
+Obrigado, volte sempre!

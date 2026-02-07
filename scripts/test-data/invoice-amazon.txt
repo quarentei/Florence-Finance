@@ -1,0 +1,31 @@
+AMAZON LOGÍSTICA S.A.
+CNPJ: 14.384.319/0001-08
+
+NOTA FISCAL ELETRÔNICA
+Data Emissão: 31/01/2026
+Série: 1
+
+VENDEDOR: AMAZON BRASIL SERVIÇOS DE VAREJO LTDA
+
+COMPRADOR: Patricia Silva
+CPF: 123.456.789-00
+
+ITENS:
+
+1. Fone Bluetooth Sem Fio                 R$ 89,90
+   Quantidade: 1
+   Descrição: Marca XYZ, Preto, 10h bateria
+
+2. Cabo USB-C 2 metros (pacote 2)         R$ 34,90
+   Quantidade: 1
+   Descrição: Carregamento rápido 100W
+
+SUBTOTAL                                  R$ 124,80
+FRETE                                     R$ 0,00 (Prime)
+IMPOSTO                                   R$ 18,72
+
+VALOR TOTAL                               R$ 143,52
+
+Forma: Crédito
+Autorização: 654321
+Data entrega prevista: 03/02/2026

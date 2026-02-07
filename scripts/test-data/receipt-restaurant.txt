@@ -1,0 +1,23 @@
+PIZZARIA ITALIA
+CNPJ: 33.456.789/0001-12
+Rua Roma, 234 - São Paulo - SP
+
+COMANDA: 145
+Data: 01/02/2026 20:30
+
+CONSUMO:
+Pizza Grande Mozzarella           49,90
+Pizza Média Calabresa             34,50
+Refrigerante 2L                   9,90
+Água mineral 1,5L                 5,50
+Sobremesa Tiramisu c/ 2           32,00
+
+SUBTOTAL                         131,80
+Taxa de serviço 10%              13,18
+TOTAL                            144,98
+
+Forma: CRÉDITO
+Autorização: 98765
+Parcelas: 1x
+
+Obrigado pela preferência!

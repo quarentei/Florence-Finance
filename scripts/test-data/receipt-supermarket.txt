@@ -1,0 +1,24 @@
+MERCADO EXTRA MATRIZ
+CNPJ: 47.012.901/0001-54
+End: Avenida Paulista, 1000 - São Paulo - SP
+
+CUPOM FISCAL - 01/02/2026
+Operador: MARIA
+Caixa: 003
+
+Arroz integral 1kg               29,90
+Feijão carioca 1kg               18,50
+Leite integral 1L x2             12,40
+Pão integral 500g                 8,90
+Ovos 12 unidades                 12,50
+Queijo meia cura 500g            24,99
+Alface crespa                      5,90
+Tomate cereja kg                 14,50
+
+SUBTOTAL                        127,59
+Desconto                         -2,50
+TOTAL                           125,09
+
+Forma: DÉBITO
+Autorização: 123456
+Data: 01/02/2026 14:32:15

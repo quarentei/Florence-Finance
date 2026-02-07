@@ -1,0 +1,25 @@
+ENEL DISTRIBUIÇÃO SÃO PAULO
+CNPJ: 07.526.847/0001-89
+
+CONTA DE ENERGIA ELÉTRICA
+Período: 01/01/2026 a 31/01/2026
+Vencimento: 15/02/2026
+
+Cliente: Patricia Silva
+Matrícula: 123456789
+Endereço: Rua Augusta, 1000 - Apto 101 - São Paulo - SP
+
+RESUMO GERAL:
+Consumo do Período: 145 kWh
+Tarifa: Residencial B1
+
+Consumo (145 kWh x 0,80): R$ 116,00
+ICMS                     : R$  34,80
+PIS/CONFINS              : R$  15,20
+Bandeira Vermelha       : R$  20,00
+
+TOTAL DEVIDO             : R$ 186,00
+
+Formas de pagamento: Débito automático
+
+Data emissão: 30/01/2026

@@ -1,0 +1,21 @@
+FARMÁCIA PRIME +
+CNPJ: 12.345.678/0001-99
+End: Rua das Flores, 560 - São Paulo - SP
+
+Data: 01/02/2026 11:15
+Caixa: 02
+
+Dipirona 500mg c/ 20 comp       15,90
+Omeprazol 20mg c/ 14 comp       28,50
+Vitamina C 1000mg c/ 30 comp    32,00
+Loratadina 10mg c/ 30 comp      19,90
+Band-Aid c/ 40 unid             12,50
+Álcool 70% 1L                    8,50
+Xarope antitussígeno 200ml      22,00
+
+SUBTOTAL                        139,30
+DESCONTO PROGRAMA FIDELIDADE     -4,19
+TOTAL                           135,11
+
+Forma: DÉBITO
+Data: 01/02/2026 11:18

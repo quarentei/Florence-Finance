@@ -1,0 +1,24 @@
+99 TAXI - CORRIDA CONCLUÍDA
+Data: 01/02/2026 15:42
+ID Corrida: 9876543
+
+SAÍDA: Avenida Paulista, 1500 - São Paulo
+CHEGADA: Rua Augusta, 2400 - São Paulo
+Distância: 3.2 km
+Tempo: 12 min
+
+VALOR BASE: R$ 18,00
+KM: 3.2 x 2,75 = R$ 8,80
+DINÂMICA (80%): R$ 10,50
+Gorjeta: R$ 5,00
+
+TOTAL: R$ 42,30
+
+Forma: Crédito
+Cartão: ****1234
+
+Motorista: João Silva (★★★★★)
+Veículo: Fiat Siena Branca
+Placa: ABC-1234
+
+Download comprovante em 99.com.br
